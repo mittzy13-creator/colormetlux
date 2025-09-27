@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colormet Lux</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="colormet.css" rel="stylesheet">
+
+    
+</head>
+<body>
+    <!-- Animated Grid Background -->
+    <div class="grid-bg"></div>
+    <div class="gradient-overlay"></div>
+    <div class="scanlines"></div>
+
+    <!-- Animated Shapes -->
+    <div class="shapes-container">
+        <div class="shape shape-circle"></div>
+        <div class="shape shape-triangle"></div>
+        <div class="shape shape-square"></div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div id="particles"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-link">
+                <svg class="logo-svg" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FF5E00;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#00B2FF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+                    <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" fill="url(#logoGradient)" opacity="0.3"/>
+                    <circle cx="20" cy="20" r="3" fill="url(#logoGradient)"/>
+                </svg>
+                <span class="logo-text">COLORMET LUX</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Acasă</a></li>
+                <li><a href="#features" class="nav-link">Servicii</a></li>
+                <li><a href="#about" class="nav-link">Despre noi</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="text-rotator">
+                <div class="text-set active">
+                    <h1 class="glitch-text" data-text="FUTURE IS NOW">Culoare care rezistă</h1>
+                    <p class="subtitle">Finisaj care impresionează</p>
+                </div>
+                
+            </div>
+        </div>
+        <div class="cta-container">
+            <a href="#features" class="cta-button cta-primary">Începe acum</a>
+            <a href="#about" class="cta-button cta-secondary">Află mai multe</a>
+        </div>
+    </section>
+
+    <!-- Features Section with Tabs -->
+    <section class="features" id="features">
+        <h2 class="section-title">Servicii Principale</h2>
+        <div class="features-container">
+            <div class="feature-tabs">
+                <div class="tab-item active" data-tab="Performanță">
+                    <span class="tab-icon">⚡</span>
+                    <span>Performanță</span>
+                </div>
+                <div class="tab-item" data-tab="Siguranță">
+                    <span class="tab-icon">🔒</span>
+                    <span>Siguranță</span>
+                </div>
+                <div class="tab-item" data-tab="Servicii">
+                    <span class="tab-icon">🌐</span>
+                    <span>Acoperire & Servicii</span>
+                </div>
+                <div class="tab-item" data-tab="Control">
+                    <span class="tab-icon">📊</span>
+                    <span>Control & Precizie</span>
+                </div>
+                <div class="tab-item" data-tab="Integrare">
+                    <span class="tab-icon">🔧</span>
+                    <span>Integrare Servicii</span>
+                </div>
+            </div>
+            <div class="feature-content">
+                <div class="content-panel active" id="Performanță">
+                    <h3>Viteză și Calitate</h3>
+                    <p>Cuptorul nostru profesional de uscare asigură polimerizarea rapidă și uniformă a vopselei în câmp electrostatic. Tehnologia avansată și echipamentele de ultimă generație garantează finisaje de înaltă calitate, rezistente la zgârieturi și la intemperii.</p>
+                    <ul class="feature-list">
+                        <li>Pregătire completă a suprafeței – sablare și grunduire pentru aderență perfectă.</li>
+                        <li>Aplicare precisă a vopselei – pistol electrostatic de ultimă generație</li>
+                        <li>Uscare rapidă și uniformă – cuptor profesional pentru polimerizare perfectă.</li>
+                        <li>Rezistență de lungă durată – finisaje premium, protecție superioară în timp.</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="Siguranță">
+                    <h3>Siguranță și Mediu Controlat</h3>
+                    <p>Cabina noastră profesională de vopsit, dotată cu trei filtre de recuperare a vopselei, menține un mediu curat și protejat, reducând pierderile și asigurând o aplicare fără impurități. Respectăm cele mai stricte norme de siguranță pentru personal și pentru mediul înconjurător.</p>
+                    <ul class="feature-list">
+                        <li>Cabină cu 3 filtre – reține și recuperează particulele de vopsea.</li>
+                        <li>Ventilație controlată – aer curat și mediu de lucru protejat.</li>
+                        <li>Respectarea normelor – conform standardelor de siguranță și mediu.</li>
+                        <li>Echipamente certificate – cuptor și pistol electrostatic profesionale.</li>
+                        <li>Protecția operatorilor – măsuri complete pentru sănătate și securitate.</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="Servicii">
+                    <h3>Servicii Complete pentru Proiecte Diverse</h3>
+                    <p>De la piese industriale la componente decorative, rețeaua noastră de echipamente permite prelucrarea unei game variate de produse. Acceptăm comenzi personalizate și oferim flexibilitate pentru proiecte unice sau serii mari.</p>
+                    <ul class="feature-list">
+                        <li>Preluăm piese mici și mari – flexibilitate pentru diverse dimensiuni.</li>
+                        <li>Finisaje personalizate – culori și texturi la alegerea clientului.</li>
+                        <li>Serii mici sau mari – lucrăm atât prototipuri cât și producție de volum.</li>
+                        <li>Servicii complete – sablare, vopsire electrostatică și uscare profesională.</li>
+                        <li>Ridicare și livrare – opțional, pentru confortul clienților.</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="Control">
+                    <h3>Control Total asupra Procesului</h3>
+                    <p>Monitorizăm atent fiecare etapă – sablare, grunduire, aplicare a vopselei, polimerizare – pentru a menține parametrii ideali de temperatură, timp și grosime. Fiecare piesă este verificată pentru a corespunde standardelor Colormet Lux de calitate premium.</p>
+                    <ul class="feature-list">
+                        <li>Monitorizare temperatură și timp – parametri verificați permanent.</li>
+                        <li>Verificare grosime strat – finisaj uniform și protecție optimă.</li>
+                        <li>Testare aderență – calitate garantată la fiecare piesă.</li>
+                        <li>Trasabilitate comenzi – fiecare lucrare are date și etape înregistrate.</li>
+                        <li>Feedback imediat – ajustări rapide pentru rezultate perfecte.</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="Integrare">
+                    <h3>Soluții Complete de Finisare</h3>
+                    <p>Oferim pachet complet: sablare profesională pe nisip fin cu compresor performant, grunduire de protectie, vopsire în câmp electrostatic și uscare în cuptor. Astfel, clienții beneficiază de o soluție integrată, de la pregătirea suprafeței până la produsul final.</p>
+                    <ul class="feature-list">
+                        <li>Sablare profesională – curățare și texturare pentru aderență maximă.</li>
+                        <li>Grunduire de protecție – strat de bază pentru rezistență îndelungată.</li>
+                        <li>Vopsire electrostatică – acoperire uniformă și culori de calitate.</li>
+                        <li>Uscare în cuptor – polimerizare rapidă și finisaj extrem de durabil.</li>
+                        <li>Filtrare triplă – recuperare eficientă a vopselei și mediu de lucru curat.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="section-title">Despre noi</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Experiență, Tehnologie și Calitate în Finisaje Metalice</h2>
+                <p>La Colormet Lux transformăm metalul în piese durabile și estetice prin tehnologii moderne de sablare, grunduire și vopsire în câmp electrostatic.</p>
+                <p>Dispunem de cuptor profesional de uscare, pistol de aplicare de ultimă generație și o cabină cu triplă filtrare care asigură un mediu controlat și pierderi minime de material.</p>
+                <p>Fiecare lucrare este atent monitorizată – de la pregătirea suprafețelor până la polimerizarea finală – pentru a oferi finisaje rezistente, culori vibrante și protecție îndelungată.
+Ne mândrim cu seriozitatea, promptitudinea și capacitatea de a oferi soluții complete pentru clienți din diverse industrii.</p>
+            </div>
+            <div class="about-visual">
+                <div class="about-graphic"></div>
+            </div>
+        </div>
+        
+        <!-- Second row with reversed layout -->
+        <div class="about-content" style="margin-top: 80px;">
+            <div class="about-visual">
+                <div class="about-graphic-alt">
+                    <div class="hexagon"></div>
+                    <div class="hexagon"></div>
+                    <div class="hexagon"></div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2>Soluții Complete și Parteneriate de Încredere</h2>
+                <p>La Colormet Lux nu oferim doar servicii de vopsire, ci construim relații de durată cu fiecare client.</p>
+                <p>Integram toate etapele – sablare, grunduire, vopsire electrostatică și uscare în cuptor – pentru a livra produse gata de utilizare, cu finisaje premium și protecție maximă.</p>
+                <p>Ne bazăm pe echipamente profesionale, procese controlate și o echipă dedicată pentru a transforma fiecare proiect într-un rezultat impecabil.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Ia legătura cu noi</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+<form id="contactForm" method="POST">
+    <div class="form-group">
+        <label for="name">Nume</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+    <div class="form-group">
+        <label for="subject">Subiect</label>
+        <input type="text" id="subject" name="subject" required>
+    </div>
+    <div class="form-group">
+        <label for="message">Mesaj</label>
+        <textarea id="message" name="message" required></textarea>
+    </div>
+    <button type="submit" class="submit-btn">Trimite mesaj</button>
+                     <div id="formResponse"></div>
+
+</form>
+
+
+            </div>
+            <div class="contact-info">
+                <h3>Contactează-ne</h3>
+                <div class="info-item">
+                    <div class="info-icon">📧</div>
+                    <div class="info-details">
+                        <h4>Email</h4>
+                        <p>colormetlux@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📱</div>
+                    <div class="info-details">
+                        <h4>Telefon</h4>
+                        <p>0746395942 / 0751582128</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-details">
+                        <h4>Adresa</h4>
+                        <p>Strada Depozitelor 17, Rm Vâlcea, jud. Vâlcea, 240183</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div class="map-placeholder">
+    <p>Găsește-ne pe Hartă</p>
+    <p style="font-size: 0.9rem; margin-top: 10px;">Strada Depozitelor 17, Rm Vâlcea</p>
+</div>
+
+<div class="map-overlay">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2817.9995080081667!2d24.33040077658959!3d45.06552105995037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x474d4727b4237d2b%3A0x5d2e8e3e927e8087!2sStrada%20Depozitelor%2017%2C%20R%C3%A2mnicu%20V%C3%A2lcea%20240183!5e0!3m2!1sen!2sro!4v1758821519618!5m2!1sen!2sro" 
+    width="600" 
+    height="450" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p class="copyright">Copyright © COLORMET LUX SRL. All rights reserved.</a></p>
+        </div>
+    </footer>
+<script src="colormet.js"></script>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const formData = new FormData(this);
+
+    fetch("trimite.php", {
+        method: "POST",
+        body: formData
+    })
+    .then(res => res.json())
+    .then(data => {
+        if (data.success) {
+            document.getElementById("formResponse").innerHTML =
+                "<p style='color:green;'>" + data.message + "</p>";
+            this.reset();
+        } else {
+            document.getElementById("formResponse").innerHTML =
+                "<p style='color:red;'>" + data.message + "</p>";
+        }
+    })
+    .catch(() => {
+        document.getElementById("formResponse").innerHTML =
+            "<p style='color:red;'>Eroare la trimiterea mesajului. Încercați din nou.</p>";
+    });
+});
+</script>
+
+</body>
+</html>
